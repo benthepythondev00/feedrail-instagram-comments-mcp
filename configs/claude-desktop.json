@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "feedrail-instagram-comments-mcp": {
+      "command": "python3",
+      "args": [
+        "/absolute/path/to/feedrail-instagram-comments-mcp/mcp_server.py"
+      ]
+    }
+  }
+}
